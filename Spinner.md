@@ -11,7 +11,7 @@ in your project build.gradle file.
 
 **2. XML Layout File**
     
-`<com.weiwangcn.betterspinner.library.material.MaterialBetterSpinner
+    `<com.weiwangcn.betterspinner.library.material.MaterialBetterSpinner
             android:id="@+id/android_material_design_spinner"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
