@@ -11,7 +11,7 @@ in your project build.gradle file.
 
 **2. XML Layout File**
     
-    ` <com.weiwangcn.betterspinner.library.material.MaterialBetterSpinner
+`<com.weiwangcn.betterspinner.library.material.MaterialBetterSpinner
             android:id="@+id/android_material_design_spinner"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -21,7 +21,7 @@ in your project build.gradle file.
 
 **3. Java Activity File**
 
-    `String[] SPINNERLIST = {"City 1", "City 2", "City 3", "City 4"};`
+`String[] SPINNERLIST = {"City 1", "City 2", "City 3", "City 4"};`
     `ArrayAdapter<String> arrayAdapter = new ArrayAdapter<String>(this,R.layout.simple_dropdown_item_1line, SPINNERLIST);`
     `MaterialBetterSpinner materialDesignSpinner = (MaterialBetterSpinner)findViewById(R.id.android_material_design_spinner);`
     `materialDesignSpinner.setAdapter(arrayAdapter);`
