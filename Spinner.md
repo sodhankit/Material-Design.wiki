@@ -2,7 +2,7 @@ Welcome to the Material-Design wiki!
 
 # How to Make Material Design Android Spinner
 
-**1. Add a dependency **
+**1. Add a dependency**
 `compile 'com.weiwangcn.betterspinner:library-material:1.1.0' `
 in your project build.gradle file.
 
