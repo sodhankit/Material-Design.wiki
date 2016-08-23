@@ -12,17 +12,11 @@ in your project build.gradle file.
 **2. XML Layout File**
 
   `<com.weiwangcn.betterspinner.library.material.MaterialBetterSpinner`
-
         `android:id="@+id/android_material_design_spinner"`
-
         `android:layout_width="match_parent"`
-
         `android:layout_height="wrap_content"`
-
         `android:hint="Material Design Spinner"`
-
         `android:textColorHint="#05ab9a"`
-
         `app:met_floatingLabel="normal" />`
 
 **3. Java Activity File**
